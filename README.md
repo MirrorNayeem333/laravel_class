@@ -6,9 +6,9 @@ A Laravel 12 web application created and configured for **CSE 416 – Web Engine
 
 ## Student Information
 
-- **Name:** *(Replace with your name)*
-- **Student ID:** *(Replace with your Student ID)*
-- **Section:** *(Replace with your section)*
+- **Name:** Kazi Md. Naimur Rahman
+- **Student ID:** 222-15-6372
+- **Section:** RE_A
 - **Course:** CSE 416 – Web Engineering Lab
 - **University:** Daffodil International University
 
